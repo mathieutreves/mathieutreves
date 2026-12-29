@@ -1,36 +1,47 @@
-# 👋 Hi there, I'm Mathieu
+<p>
+<a href="https://trevesmathieu.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" alt="Mathieu Treves" width="236">
+  </picture>
+</a>
+</p>
 
-## 🧑‍💻 About me
-- 🛠️ Firmware/Software Developer @ GPS Standard
-- 📚 Msc in Cybersecurity @ Politecnico di Torino
-- 🎯 Specialized in embedded systems and radar technology
-- 🌍 Based in Saint-Vincent, Valle d'Aosta, Italy
+Computer engineer in Saint-Vincent, Valle d'Aosta, Italy. I develop radar firmware at GPS Standard, and I design, build and run [Adret](https://adret.it), a hiking platform for Italy.
 
-## 🔧 Main Tech Stack
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+**[trevesmathieu.com](https://trevesmathieu.com)** · [Projects](https://trevesmathieu.com/projects) · [Work](https://trevesmathieu.com/work) · [LinkedIn](https://www.linkedin.com/in/mathieu-treves) · [Email](mailto:mathieutreves@gmail.com)
 
-### 🛠️ Tools & Frameworks
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<a href="https://adret.it">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/adret-dark.webp">
+    <img src="assets/adret-light.webp" alt="Adret: mountain data from many sources, on one map. The 3D map on a computer, and a trail with its walking time and avalanche danger on a phone." width="100%">
+  </picture>
+</a>
 
-### 🌱 Also Familiar With
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+## Adret
 
-## 📫 How to reach me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mathieu-treves-253ba5172/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mathieutreves@gmail.com)
+Adret shows trails and the conditions along them on one map: weather and radar, avalanche bulletins, civil-protection alerts, snow cover, webcams and live stations. It plans routes over several days, gives walking times that adapt to your own hikes, and records and navigates offline. It is in open beta on the web, Android and iOS, in eight languages.
+
+I am its only developer, from the geodata pipeline to the store listings. It is built with TypeScript, React, MapLibre, Node.js, PostGIS, Python, Kotlin and Swift, with self-hosted maps, routing and search.
+
+**[adret.it](https://adret.it)** · [Google Play](https://play.google.com/store/apps/details?id=it.adret.app) · [TestFlight](https://testflight.apple.com/join/Z26q1swz) · [Status](https://status.adret.it) · [Architecture](https://trevesmathieu.com/projects/adret)
+
+The main repository is private. These parts are open source:
+
+- **[valhalla-wasm](https://github.com/adret-maps/valhalla-wasm)**: the Valhalla routing engine compiled to WebAssembly, for offline routing in browsers, Web Workers and Node.
+- **[hiking-time](https://github.com/adret-maps/hiking-time)**: a preprint on personalising walking-time estimates, studied on 13,462 recorded hikes, with its data and reproducible analysis. [doi:10.5281/zenodo.25733955](https://doi.org/10.5281/zenodo.25733955)
+
+## Work
+
+Since 2020 I have worked at GPS Standard on perimeter security systems:
+
+- **Firmware** for a 77 GHz radar and a buried-cable sensor, in C on DSP, ARM and C2000 cores
+- **Software** to configure and monitor the radar, and to reach it remotely, in C# and .NET
+- **Analysis** in Python: Kalman-filter tracking, and models that tell people, animals and vehicles apart
+
+## Also
+
+- **[pagedate](https://github.com/mathieutreves/pagedate)**: a library and browser extension that finds when a web page was published, whether it has changed since, and how far to trust the date.
+- **[PROMET&O](https://trevesmathieu.com/projects/masters-thesis)**: my Master's thesis at Politecnico di Torino (Computer Engineering, Cybersecurity), a sensor platform rebuilt around one identity service and a dynamic API gateway.
+
+[All projects](https://trevesmathieu.com/projects)
